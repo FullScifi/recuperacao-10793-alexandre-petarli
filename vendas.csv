@@ -1,0 +1,9 @@
+data,vendedor,produto,quantidade,preco_unitario
+2024-01-05,Ana,Teclado,2,45.99
+2024-01-07,Bruno,Monitor,1,199.90
+2024-01-10,Ana,Rato,3,25.00
+2024-01-12,Carlos,Cadeira,2,120.00
+2024-01-15,Bruno,Teclado,1,45.99
+2024-01-18,Ana,Monitor,2,199.90
+2024-01-20,Carlos,Rato,5,25.00
+2024-01-22,Bruno,Caderno,10,3.80
